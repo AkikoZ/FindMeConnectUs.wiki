@@ -9,4 +9,5 @@
 * JavaScript 语言版本统一使用 ECMAScript 6
 
 ## 项目规范
+* 文件名使用小写字母，以下划线分隔，如 `map_generator.js`
 * 使用语言推荐的缩进规范（若无则统一使用 4 作为缩进，使用空格代替 tab）
