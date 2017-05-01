@@ -1,8 +1,8 @@
 ## Git 要求
 * 请在本地的 `.git/info/exclude` 文件中排除你所使用的 IDE 产生的附带文件。如果你使用 **Intellij IDEA**，那么你的 `.git/info/exclude` 文件内容应该为：
 ```
-/ProjectName.iml
-/.idea
+*.iml
+.idea
 ```
 
 ## 实现要求
